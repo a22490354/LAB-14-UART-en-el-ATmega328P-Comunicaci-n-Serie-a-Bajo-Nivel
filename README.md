@@ -4,7 +4,7 @@
 
 **Curso:** Lenguajes de Interfaz (SCC-1014)
 **Unidad 4:** Programación de Dispositivos
-**Alumno:** Hernandez Garcia Martin
+**Alumno:** Hernandez Garcia Martin, Torres Medrano Joahan
 **Instituto Tecnológico de Mexicali (TecNM)**
 
 Comunicación serie configurando directamente los registros del UART del ATmega328P (sin `Serial.begin`).
